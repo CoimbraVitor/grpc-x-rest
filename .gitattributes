@@ -1,2 +1,6 @@
-relatorio/** linguist-vendored
+*.tex linguist-documentation
+*.bib linguist-documentation
+relatorio/* linguist-documentation
+relatorio/** linguist-documentation
+results/* linguist-vendored
 results/** linguist-vendored
